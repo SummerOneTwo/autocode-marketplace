@@ -1,17 +1,17 @@
 {
   "name": "autocode",
-  "version": "4.1.1",
+  "version": "4.2.0",
   "source_repository": "https://github.com/SZTU-ACM/AutoCode",
   "source_fingerprint": {
-    ".dsh-plugin": "4c95a2084854c344fa16fb121e1194ee210e9ffed7745d972a1a47b1664e9fa2",
-    "rules": "0aa3702faa732b885f27ecc2a4a46e48bfc95d4fe4cc5835f5b323a1cb768ddd",
-    "skills": "2e2f6ca72f07e5c17606a4ad9ffff5f4759bb8670b8f61f04365e59a48dea81e",
-    "src": "e2f28d2f16a2c97452a57be0d98df0e2a9abbb4a4e6ab7df960b7c7b04711363",
-    "pyproject.toml": "3c7dff1f7df86fb9428270c2bb5aad97b9aade3ac3ade7b028bd96ad9ae681c4",
-    "uv.lock": "898ffce3586e603937ebb54123f9165e952e5d86a397f734168ed68b84ee04c2",
-    "README.md": "98a11eee71a4dd5c894865a40b75b235d0cd0c4d083198704f1adc435f84159c",
+    ".dsh-plugin": "db83bf4ed3b8d0b1ea764a9c67c092cd628488866c53eaffe1b801829491d215",
+    "rules": "906c89323f3d0ca70cb630671f03d2581f08ef0d474fe69ae506545acdac1fae",
+    "skills": "a76cb50405dc72b42a69787581ec1d65b3e8dc4ec90dece3ab0ab442acc2fa8c",
+    "src": "f939d393cda655e7287bc41d66039d9b0fd94c7e50275327c5baa1b3b333c8fa",
+    "pyproject.toml": "9ee34a06838a5a15ba2028b97fe3f74157633b0147f0d5532a872dd83757d540",
+    "uv.lock": "2a4868fae68df5ee90292a9039a36de57ef34a24a4f1954d85565c02a51d44e4",
+    "README.md": "85cf5bc604eefc0165f7e7dea3bcb80533cd9c7891709cb6dbd3f210be35a1f8",
     "TROUBLESHOOTING.md": "e6ba0d18056103d02b5ece6155231e20782d3b7578f68ff65a706098d203a7a0",
-    "CHANGELOG.md": "c1d74d9407ed0263a1fce21c34fcb750e301daa21b4de288bebb4a1ed25ace23",
+    "CHANGELOG.md": "a49703b0a42cf2bd16cda731c85f8533a9c583d925221c1b2e211b59c1bac589",
     "LICENSE": "5bc75cba9ef77fef96b9ad8769c3f541b41db40a9607afd1d83294da5c2a4f72"
   },
   "target": "dsh"
